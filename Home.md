@@ -1,6 +1,7 @@
-#Table of Contents
-1.[My Topic Title](#Heading-1) 
-2.[My Topic Subtitle](#Heading-5)
+# Table of Contents
+1. [My Topic Title](#Heading-1) 
+2. [My Topic Subtitle](#Heading-5)
+
 # Heading 1
 This is my sample text
 
