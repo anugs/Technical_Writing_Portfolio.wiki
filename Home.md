@@ -7,7 +7,7 @@ This is my sample text
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-! [An image of a dog. ] (https://github.com/anugs/Technical_Writing_Portfolio/blob/7301264a8616ce1d77bc2bad430c8d7a1ee63a09/Phone%20pics%20481.jpg)
+![An image of a dog.](https://github.com/anugs/Technical_Writing_Portfolio/blob/7301264a8616ce1d77bc2bad430c8d7a1ee63a09/Phone%20pics%20481.jpg)
 
 ## Heading 2
 ### Heading 3
