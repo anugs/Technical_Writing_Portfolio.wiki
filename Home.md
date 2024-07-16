@@ -22,3 +22,9 @@ This is my sample text
 Welcome to the Technical_Writing_Portfolio wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+<div align="left">
+<a href=" https://www.youtube.com/watch?v=Z-vZuBX0Cmk ">
+<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+</a>
+</div>
